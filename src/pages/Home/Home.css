@@ -1,0 +1,125 @@
+
+/* Umumiy sahifa */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f6f7fb;
+}
+
+/* Yuqori va pastdagi rasmlar */
+img {
+  display: block;
+  margin: 30px auto;
+  max-width: 90%;
+}
+
+/* Cardlar joylashuvi */
+.Cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 60px auto;
+  flex-wrap: wrap;
+}
+
+/* Bitta card */
+.Card {
+  background-color: #ffffff;
+  width: 260px;
+  padding: 30px 20px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover effekti */
+.Card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Emoji */
+.Card h1 {
+  font-size: 50px;
+  margin: 0;
+}
+
+/* Kichik matn */
+.Card p {
+  margin: 15px 0 5px;
+  font-size: 16px;
+  color: #777;
+}
+
+/* Sarlavha */
+.Card h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #222;
+  font-weight: 600;
+}
+/* Cardlar */
+.Cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 60px auto;
+  flex-wrap: wrap;
+}
+
+/* Bitta card */
+.Card {
+  background-color: #ffffff;
+  width: 260px;
+  padding: 30px 20px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover effekt */
+.Card:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 25px 50px rgba(86, 12, 227, 0.25);
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+/* Emoji icon */
+.Card h1 {
+  font-size: 50px;
+  margin: 0;
+  transition: transform 0.4s ease;
+}
+
+/* Icon aylanishi */
+.Card:hover h1 {
+  transform: rotate(12deg) scale(1.1);
+}
+
+/* Textlar */
+.Card p {
+  margin: 15px 0 5px;
+  font-size: 16px;
+  color: #777;
+  transition: color 0.3s ease;
+}
+
+.Card h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #222;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+/* Hoverda text oq bo‘ladi */
+.Card:hover p,
+.Card:hover h2 {
+  color: #ffffff;
+}

@@ -1,0 +1,106 @@
+.team-page {
+  max-width: 900px;
+  margin: 60px auto;
+  font-family: 'Segoe UI', sans-serif;
+  color: #222;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 40px;
+}
+
+/* Invite box */
+.invite-box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  margin-bottom: 50px;
+}
+
+.invite-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.invite-row input,
+.invite-row select {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  transition: border 0.3s;
+}
+
+.invite-row input:hover,
+.invite-row select:hover {
+  border-color: #6a11cb;
+}
+
+/* Button */
+.send-btn {
+  margin-top: 10px;
+  padding: 12px 22px;
+  background: #6a11cb;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.send-btn:hover {
+  background: #2575fc;
+  transform: translateY(-3px);
+}
+
+/* Members */
+.members h2 {
+  margin-bottom: 20px;
+}
+
+.member {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid #eee;
+  transition: background 0.3s;
+}
+
+/* Member hover */
+.member:hover {
+  background: #f4f3ff;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.role {
+  font-size: 14px;
+  color: #888;
+}
+
+/* Buttons */
+.edit,
+.delete {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.edit:hover {
+  color: #6a11cb;
+}
+
+.delete:hover {
+  color: crimson;
+}

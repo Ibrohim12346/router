@@ -1,0 +1,64 @@
+/* Sahifa markazda */
+.error-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* 404 katta raqam */
+.error-code {
+  font-size: 120px;
+  font-weight: 800;
+  margin: 0;
+  animation: float 2.5s ease-in-out infinite;
+}
+
+/* Sarlavha */
+.error-title {
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+/* Matn */
+.error-text {
+  font-size: 18px;
+  max-width: 420px;
+  opacity: 0.9;
+}
+
+/* Tugma */
+.error-btn {
+  margin-top: 30px;
+  padding: 14px 30px;
+  background-color: #ffffff;
+  color: #560ce3;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.error-btn:hover {
+  background-color: #f1f1f1;
+  transform: translateY(-4px);
+}
+
+/* Animatsiya */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}

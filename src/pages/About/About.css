@@ -1,0 +1,109 @@
+/* Umumiy sahifa */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f6fa;
+}
+
+/* Yuqoridagi rasm */
+img {
+  display: block;
+  margin: 30px auto;
+  max-width: 90%;
+}
+
+/* Cardlar qatori */
+.Crads {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin: 80px auto;
+  flex-wrap: wrap;
+}
+
+/* Bitta katta card */
+.Crad {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  width: 420px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+}
+
+/* Card hover */
+.Crad:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 55px rgba(86, 12, 227, 0.25);
+}
+
+/* Card ichidagi rasm */
+.Crad img {
+  width: 100%;
+  border-radius: 14px;
+}
+
+/* Sarlavha */
+.Crad h1 {
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+/* Device category grid */
+.cate {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+/* Har bir device */
+.dev {
+  background: #f3f4f9;
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Device hover */
+.dev:hover {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  transform: scale(1.05);
+}
+
+/* Icon */
+.dev h1 {
+  font-size: 36px;
+  margin: 0;
+}
+
+/* Nomi */
+.dev h2 {
+  font-size: 18px;
+  margin: 8px 0 5px;
+  color: #333;
+}
+
+/* Foiz */
+.dev p {
+  font-size: 16px;
+  color: #666;
+  margin: 0;
+}
+
+/* Hoverda text oq bo‘lsin */
+.dev:hover h1,
+.dev:hover h2,
+.dev:hover p {
+  color: #ffffff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .Crad {
+    width: 90%;
+  }
+}
